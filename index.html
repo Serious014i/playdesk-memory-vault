@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Memory Vault</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sandbox-shim.js"></script>
+  <script defer src="./ads.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="topbar">
+      <div class="tb-g">
+        <div class="brand">MEMORY VAULT</div>
+        <div class="pill"><span class="lbl">STAGE</span><strong id="stageVal">1 / 4</strong></div>
+        <div class="pill"><span class="lbl">MOVES</span><strong id="movesVal">0</strong></div>
+        <div class="pill"><span class="lbl">SCORE</span><strong id="scoreVal">0</strong></div>
+      </div>
+      <div class="tb-g">
+        <button id="resetBtn" class="btn-sm" type="button">NEW</button>
+        <button id="muteBtn" class="btn-sm" type="button">SFX ON</button>
+      </div>
+    </div>
+    <div id="stage"><canvas id="gameCanvas"></canvas></div>
+    <div id="foot">Flip matching neon rune pairs · Chain consecutive matches for combo bonus points</div>
+    <div id="winOverlay" class="overlay hidden">
+      <div class="card">
+        <div class="eyebrow">VAULT UNLOCKED</div>
+        <h2 id="winTitle">STAGE CLEARED!</h2>
+        <p id="winSub" class="sub">Solved in 14 moves</p>
+        <button id="nextBtn" class="btn-pri" type="button">NEXT STAGE</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
